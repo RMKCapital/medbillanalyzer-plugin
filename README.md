@@ -1,5 +1,7 @@
 # MedBillAnalyzer plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rmkcapital-medbillanalyzer-plugin-fcdab671/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rmkcapital-medbillanalyzer-plugin-fcdab671)
+
 Check a medical bill against your insurer's Explanation of Benefits (EOB) and see where the bill asks for more than your plan says you owe.
 
 This plugin connects Claude Code, Cowork, Cursor and Gemini CLI to MedBillAnalyzer's remote MCP server, and adds a skill that tells the agent how to use it.
